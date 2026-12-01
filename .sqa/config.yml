@@ -15,38 +15,42 @@ sqa_criteria:
     repos:
       github.com/PalomoIFCA/testerpyo git:
         commands:
-        - /usr/bin/env sh .sqa/script.bone_alert_spider.sh
-        container: qc.acc_teal_thankful_mink
+        - /usr/bin/env sh .sqa/script.heather_apprehensive_grizzly.sh
+        container: qc.acc_currant_perceptive_dugong
   QC.Doc:
     repos:
       github.com/PalomoIFCA/testerpyo find_doc_files.py:
         commands:
-        - /usr/bin/env sh .sqa/script.cosmos_observant_spren.sh
-        container: qc.doc_peach_understanding_owl
+        - /usr/bin/env sh .sqa/script.ice_methodical_ibis.sh
+        container: qc.doc_chartreuse_courageous_manatee
       github.com/PalomoIFCA/testerpyo git:
         commands:
-        - /usr/bin/env sh .sqa/script.marina_gentle_wasp.sh
-        container: qc.doc_mustard_thoughtful_boar
+        - /usr/bin/env sh .sqa/script.wine_studious_vulture.sh
+        container: qc.doc_blush_balanced_boar
       github.com/PalomoIFCA/testerpyo markdownlint:
         commands:
-        - /usr/bin/env sh .sqa/script.seafoam_focused_kookaburra.sh
-        container: qc.doc_bone_delighted_bat
+        - /usr/bin/env sh .sqa/script.prussian_positive_kookaburra.sh
+        container: qc.doc_jade_apprehensive_jellyfish
   QC.Lic:
     repos:
       github.com/PalomoIFCA/testerpyo licensee:
         commands:
-        - /usr/bin/env sh .sqa/script.persimmon_sympathetic_jackal.sh
-        container: qc.lic_raspberry_spontaneous_cassowary
+        - /usr/bin/env sh .sqa/script.mint_productive_goat.sh
+        container: qc.lic_incarnadine_vibrant_camel
   QC.Sty:
     repos:
+      github.com/PalomoIFCA/testerpyo jsonlint:
+        commands:
+        - /usr/bin/env sh .sqa/script.grege_dedicated_goat.sh
+        container: qc.sty_celadon_decisive_griffin
       github.com/PalomoIFCA/testerpyo pynblint.py:
         commands:
-        - /usr/bin/env sh .sqa/script.jade_diligent_frog.sh
-        container: qc.sty_linen_inventive_bison
+        - /usr/bin/env sh .sqa/script.orchid_logical_camel.sh
+        container: qc.sty_indigo_enthusiastic_newt
   QC.Ver:
     repos:
       github.com/PalomoIFCA/testerpyo get_git_tags.py:
         commands:
-        - /usr/bin/env sh .sqa/script.lemon_practical_finch.sh
-        container: qc.ver_salmon_fair_badger
+        - /usr/bin/env sh .sqa/script.gold_devoted_lobster.sh
+        container: qc.ver_cosmos_mature_cormorant
 timeout: 5400
