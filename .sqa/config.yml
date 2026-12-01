@@ -15,38 +15,38 @@ sqa_criteria:
     repos:
       github.com/PalomoIFCA/testerpyo git:
         commands:
-        - /usr/bin/env sh .sqa/script.maroon_respectful_frog.sh
-        container: qc.acc_glacier_thoughtful_gazelle
+        - /usr/bin/env sh .sqa/script.bone_alert_spider.sh
+        container: qc.acc_teal_thankful_mink
   QC.Doc:
     repos:
       github.com/PalomoIFCA/testerpyo find_doc_files.py:
         commands:
-        - /usr/bin/env sh .sqa/script.rose_eccentric_chameleon.sh
-        container: qc.doc_cerise_empathetic_spren
+        - /usr/bin/env sh .sqa/script.cosmos_observant_spren.sh
+        container: qc.doc_peach_understanding_owl
       github.com/PalomoIFCA/testerpyo git:
         commands:
-        - /usr/bin/env sh .sqa/script.ginger_candid_mongoose.sh
-        container: qc.doc_sunset_calm_ocelot
+        - /usr/bin/env sh .sqa/script.marina_gentle_wasp.sh
+        container: qc.doc_mustard_thoughtful_boar
       github.com/PalomoIFCA/testerpyo markdownlint:
         commands:
-        - /usr/bin/env sh .sqa/script.denim_agile_cockatoo.sh
-        container: qc.doc_lapis_spirited_horse
+        - /usr/bin/env sh .sqa/script.seafoam_focused_kookaburra.sh
+        container: qc.doc_bone_delighted_bat
   QC.Lic:
     repos:
       github.com/PalomoIFCA/testerpyo licensee:
         commands:
-        - /usr/bin/env sh .sqa/script.gray_fierce_hare.sh
-        container: qc.lic_wheat_agile_roc
+        - /usr/bin/env sh .sqa/script.persimmon_sympathetic_jackal.sh
+        container: qc.lic_raspberry_spontaneous_cassowary
   QC.Sty:
     repos:
       github.com/PalomoIFCA/testerpyo pynblint.py:
         commands:
-        - /usr/bin/env sh .sqa/script.slate_focused_kingfisher.sh
-        container: qc.sty_linen_lively_griffin
+        - /usr/bin/env sh .sqa/script.jade_diligent_frog.sh
+        container: qc.sty_linen_inventive_bison
   QC.Ver:
     repos:
       github.com/PalomoIFCA/testerpyo get_git_tags.py:
         commands:
-        - /usr/bin/env sh .sqa/script.cinnamon_sweet_orca.sh
-        container: qc.ver_ochre_brave_snail
+        - /usr/bin/env sh .sqa/script.lemon_practical_finch.sh
+        container: qc.ver_salmon_fair_badger
 timeout: 5400
